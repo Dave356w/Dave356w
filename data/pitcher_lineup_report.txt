@@ -1,5 +1,5 @@
-# generated 2026-11-29T19:29Z by lineup-window-collect
-# run: https://github.com/Dave356w/Dave356w/actions/runs/46300596045
+# generated 2026-12-01T00:12Z by lineup-window-collect
+# run: https://github.com/Dave356w/Dave356w/actions/runs/46542592316
 # diagnostic only -- nothing here reaches a lean, delta or grade
 
 PITCHER x LINEUP INTERACTION -- per hitter, PAs against the starter
